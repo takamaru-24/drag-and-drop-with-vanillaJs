@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    background: linear-gradient(to bottom right,
+            #0368f7, #668ce5);
+
+    display: grid;
+    place-items: center;
+}
+
+
+
+
+.fill {
+    background-image: url("https://picsum.photos/250");
+    width: 250px;
+    height: 250px;
+    background-size: cover;
+    object-fit: cover;
+    position: relative;
+    top: 5px;
+    left: 5px;
+    cursor: pointer;
+}
+
+.empty {
+    display: inline-block;
+    width: 260px;
+    height: 260px;
+    border: 2px solid #4a71a1;
+    background-color: white;
+    margin: 10px;
+}
+
+
+.hold {
+    border: 4px solid #ccc;
+}
+
+.hovered {
+    background-color: #f4f4f4;
+    border-style: dotted;
+
+}
+
+.invisible {
+    display: none;
+}
